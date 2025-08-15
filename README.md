@@ -1,5 +1,5 @@
 # CWDF
-A Change-driven Spatiotemporal Data Fusion Method for Dynamic Water Scenarios Using Satellite Imagery.  
+A Change-adaptive Spatiotemporal Data Fusion Method for Dynamic Water Scenarios Using Satellite Imagery.  
 
 Python code for CWDF
 Available time: 13/8/2025
